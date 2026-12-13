@@ -1,7 +1,5 @@
 ## Hi there 👋
 
-📚 **[Study guide library](https://study-library.YOUR-NAME.workers.dev)**: calm, clear study guides built from class notes. Sign in with any Google account to read the shelf or make your own.
-
 <!--
 **mbcla-ascii/mbcla-ascii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
